@@ -9,6 +9,8 @@ import { Mekari } from "./reels/Mekari";
 import MEK from "./reels/mekari-data.json";
 import { MekariC } from "./reels/MekariC";
 import MEKC from "./reels/mekari-c-data.json";
+import { RekorRsa } from "./reels/RekorRsa";
+import RSA from "./reels/rsa-data.json";
 export const FPS = 30;
 export const Root = () => (
   <>
@@ -19,5 +21,6 @@ export const Root = () => (
     <Composition id="OpenaiDigugat" component={OpenaiDigugat} width={1080} height={1920} fps={FPS} durationInFrames={Math.round(OAI.dur * FPS)} />
     <Composition id="Mekari" component={Mekari} width={1080} height={1920} fps={FPS} durationInFrames={Math.round(MEK.dur * FPS)} />
     <Composition id="MekariC" component={MekariC} width={1080} height={1920} fps={FPS} durationInFrames={Math.round(MEKC.dur * FPS)} />
+    <Composition id="RekorRsa" component={RekorRsa} width={1080} height={1920} fps={FPS} durationInFrames={Math.round(RSA.dur * FPS)} />
   </>
 );
