@@ -11,6 +11,8 @@ import { MekariC } from "./reels/MekariC";
 import MEKC from "./reels/mekari-c-data.json";
 import { RekorRsa } from "./reels/RekorRsa";
 import RSA from "./reels/rsa-data.json";
+import { RemModel } from "./reels/RemModel";
+import REM from "./reels/rem-data.json";
 export const FPS = 30;
 export const Root = () => (
   <>
@@ -22,5 +24,6 @@ export const Root = () => (
     <Composition id="Mekari" component={Mekari} width={1080} height={1920} fps={FPS} durationInFrames={Math.round(MEK.dur * FPS)} />
     <Composition id="MekariC" component={MekariC} width={1080} height={1920} fps={FPS} durationInFrames={Math.round(MEKC.dur * FPS)} />
     <Composition id="RekorRsa" component={RekorRsa} width={1080} height={1920} fps={FPS} durationInFrames={Math.round(RSA.dur * FPS)} />
+    <Composition id="RemModel" component={RemModel} width={1080} height={1920} fps={FPS} durationInFrames={Math.round(REM.dur * FPS)} />
   </>
 );
