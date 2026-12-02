@@ -1,0 +1,596 @@
+{
+ "duration": 45.871,
+ "source": "VO manual ElevenLabs dari Endrich; timing diperkirakan",
+ "words": [
+  {
+   "word": "Anthropic",
+   "start": 0.0,
+   "end": 0.448
+  },
+  {
+   "word": "baru",
+   "start": 0.448,
+   "end": 0.746
+  },
+  {
+   "word": "aja",
+   "start": 0.746,
+   "end": 1.045
+  },
+  {
+   "word": "nginjak",
+   "start": 1.045,
+   "end": 1.343
+  },
+  {
+   "word": "rem",
+   "start": 1.343,
+   "end": 1.493
+  },
+  {
+   "word": "sendiri.",
+   "start": 1.493,
+   "end": 2.03
+  },
+  {
+   "word": "Mereka",
+   "start": 2.4,
+   "end": 2.791
+  },
+  {
+   "word": "nunda",
+   "start": 2.791,
+   "end": 3.052
+  },
+  {
+   "word": "pelatihan",
+   "start": 3.052,
+   "end": 3.574
+  },
+  {
+   "word": "model",
+   "start": 3.574,
+   "end": 3.835
+  },
+  {
+   "word": "AI",
+   "start": 3.835,
+   "end": 4.096
+  },
+  {
+   "word": "berikutnya",
+   "start": 4.096,
+   "end": 4.618
+  },
+  {
+   "word": "minimal",
+   "start": 4.618,
+   "end": 5.009
+  },
+  {
+   "word": "6",
+   "start": 5.009,
+   "end": 5.401
+  },
+  {
+   "word": "minggu,",
+   "start": 5.401,
+   "end": 5.74
+  },
+  {
+   "word": "dari",
+   "start": 5.97,
+   "end": 6.249
+  },
+  {
+   "word": "November",
+   "start": 6.249,
+   "end": 6.668
+  },
+  {
+   "word": "ke",
+   "start": 6.668,
+   "end": 6.807
+  },
+  {
+   "word": "Januari.",
+   "start": 6.807,
+   "end": 7.31
+  },
+  {
+   "word": "Bukan",
+   "start": 7.61,
+   "end": 7.85
+  },
+  {
+   "word": "karena",
+   "start": 7.85,
+   "end": 8.209
+  },
+  {
+   "word": "ada",
+   "start": 8.209,
+   "end": 8.449
+  },
+  {
+   "word": "insiden,",
+   "start": 8.449,
+   "end": 8.88
+  },
+  {
+   "word": "katanya",
+   "start": 9.17,
+   "end": 9.605
+  },
+  {
+   "word": "buat",
+   "start": 9.605,
+   "end": 9.749
+  },
+  {
+   "word": "memperketat",
+   "start": 9.749,
+   "end": 10.329
+  },
+  {
+   "word": "keamanan",
+   "start": 10.329,
+   "end": 10.763
+  },
+  {
+   "word": "dulu.",
+   "start": 10.763,
+   "end": 11.14
+  },
+  {
+   "word": "Lebih",
+   "start": 11.43,
+   "end": 11.706
+  },
+  {
+   "word": "dari",
+   "start": 11.706,
+   "end": 11.983
+  },
+  {
+   "word": "100",
+   "start": 11.983,
+   "end": 12.674
+  },
+  {
+   "word": "engineer",
+   "start": 12.674,
+   "end": 13.088
+  },
+  {
+   "word": "langsung",
+   "start": 13.088,
+   "end": 13.364
+  },
+  {
+   "word": "dipindah",
+   "start": 13.364,
+   "end": 13.779
+  },
+  {
+   "word": "ke",
+   "start": 13.779,
+   "end": 13.917
+  },
+  {
+   "word": "tim",
+   "start": 13.917,
+   "end": 14.055
+  },
+  {
+   "word": "keamanan",
+   "start": 14.055,
+   "end": 14.47
+  },
+  {
+   "word": "dan",
+   "start": 14.47,
+   "end": 14.608
+  },
+  {
+   "word": "pengawasan",
+   "start": 14.608,
+   "end": 15.161
+  },
+  {
+   "word": "AI.",
+   "start": 15.161,
+   "end": 15.52
+  },
+  {
+   "word": "Tapi",
+   "start": 15.85,
+   "end": 16.141
+  },
+  {
+   "word": "yang",
+   "start": 16.141,
+   "end": 16.287
+  },
+  {
+   "word": "bikin",
+   "start": 16.287,
+   "end": 16.578
+  },
+  {
+   "word": "heboh",
+   "start": 16.578,
+   "end": 16.87
+  },
+  {
+   "word": "bukan",
+   "start": 16.87,
+   "end": 17.161
+  },
+  {
+   "word": "itu.",
+   "start": 17.161,
+   "end": 17.54
+  },
+  {
+   "word": "CEO-nya,",
+   "start": 17.8,
+   "end": 18.249
+  },
+  {
+   "word": "Dario",
+   "start": 18.249,
+   "end": 18.595
+  },
+  {
+   "word": "Amodei,",
+   "start": 18.595,
+   "end": 19.217
+  },
+  {
+   "word": "minta",
+   "start": 19.217,
+   "end": 19.563
+  },
+  {
+   "word": "pemerintah",
+   "start": 19.563,
+   "end": 20.254
+  },
+  {
+   "word": "Amerika",
+   "start": 20.254,
+   "end": 20.945
+  },
+  {
+   "word": "bikin",
+   "start": 20.945,
+   "end": 21.291
+  },
+  {
+   "word": "batas",
+   "start": 21.291,
+   "end": 21.637
+  },
+  {
+   "word": "kecepatan",
+   "start": 21.637,
+   "end": 22.328
+  },
+  {
+   "word": "buat",
+   "start": 22.328,
+   "end": 22.501
+  },
+  {
+   "word": "AI.",
+   "start": 22.501,
+   "end": 22.95
+  },
+  {
+   "word": "Aturannya:",
+   "start": 23.25,
+   "end": 23.86
+  },
+  {
+   "word": "model",
+   "start": 24.08,
+   "end": 24.4
+  },
+  {
+   "word": "AI",
+   "start": 24.4,
+   "end": 24.719
+  },
+  {
+   "word": "yang",
+   "start": 24.719,
+   "end": 24.879
+  },
+  {
+   "word": "jauh",
+   "start": 24.879,
+   "end": 25.039
+  },
+  {
+   "word": "lebih",
+   "start": 25.039,
+   "end": 25.358
+  },
+  {
+   "word": "pintar",
+   "start": 25.358,
+   "end": 25.678
+  },
+  {
+   "word": "nggak",
+   "start": 25.678,
+   "end": 25.838
+  },
+  {
+   "word": "boleh",
+   "start": 25.838,
+   "end": 26.157
+  },
+  {
+   "word": "langsung",
+   "start": 26.157,
+   "end": 26.477
+  },
+  {
+   "word": "dipakai",
+   "start": 26.477,
+   "end": 26.956
+  },
+  {
+   "word": "buat",
+   "start": 26.956,
+   "end": 27.116
+  },
+  {
+   "word": "bikin",
+   "start": 27.116,
+   "end": 27.436
+  },
+  {
+   "word": "model",
+   "start": 27.436,
+   "end": 27.755
+  },
+  {
+   "word": "AI",
+   "start": 27.755,
+   "end": 28.075
+  },
+  {
+   "word": "berikutnya,",
+   "start": 28.075,
+   "end": 28.81
+  },
+  {
+   "word": "harus",
+   "start": 29.06,
+   "end": 29.335
+  },
+  {
+   "word": "nunggu",
+   "start": 29.335,
+   "end": 29.609
+  },
+  {
+   "word": "60",
+   "start": 29.609,
+   "end": 30.159
+  },
+  {
+   "word": "sampai",
+   "start": 30.159,
+   "end": 30.433
+  },
+  {
+   "word": "90",
+   "start": 30.433,
+   "end": 30.983
+  },
+  {
+   "word": "hari.",
+   "start": 30.983,
+   "end": 31.34
+  },
+  {
+   "word": "Masalahnya,",
+   "start": 31.62,
+   "end": 32.284
+  },
+  {
+   "word": "Anthropic",
+   "start": 32.284,
+   "end": 32.717
+  },
+  {
+   "word": "sendiri",
+   "start": 32.717,
+   "end": 33.15
+  },
+  {
+   "word": "cuma",
+   "start": 33.15,
+   "end": 33.439
+  },
+  {
+   "word": "coba",
+   "start": 33.439,
+   "end": 33.727
+  },
+  {
+   "word": "nunggu",
+   "start": 33.727,
+   "end": 34.016
+  },
+  {
+   "word": "2",
+   "start": 34.016,
+   "end": 34.305
+  },
+  {
+   "word": "minggu.",
+   "start": 34.305,
+   "end": 34.68
+  },
+  {
+   "word": "Dan",
+   "start": 34.92,
+   "end": 35.059
+  },
+  {
+   "word": "kritikus",
+   "start": 35.059,
+   "end": 35.475
+  },
+  {
+   "word": "bilang,",
+   "start": 35.475,
+   "end": 35.836
+  },
+  {
+   "word": "perusahaan",
+   "start": 35.836,
+   "end": 36.391
+  },
+  {
+   "word": "ini",
+   "start": 36.391,
+   "end": 36.668
+  },
+  {
+   "word": "dulu",
+   "start": 36.668,
+   "end": 36.946
+  },
+  {
+   "word": "justru",
+   "start": 36.946,
+   "end": 37.223
+  },
+  {
+   "word": "ngelobi",
+   "start": 37.223,
+   "end": 37.639
+  },
+  {
+   "word": "nolak",
+   "start": 37.639,
+   "end": 37.917
+  },
+  {
+   "word": "aturan",
+   "start": 37.917,
+   "end": 38.333
+  },
+  {
+   "word": "AI",
+   "start": 38.333,
+   "end": 38.611
+  },
+  {
+   "word": "yang",
+   "start": 38.611,
+   "end": 38.749
+  },
+  {
+   "word": "ketat.",
+   "start": 38.749,
+   "end": 39.11
+  },
+  {
+   "word": "Jadi,",
+   "start": 39.4,
+   "end": 39.812
+  },
+  {
+   "word": "ini",
+   "start": 39.812,
+   "end": 40.128
+  },
+  {
+   "word": "niat",
+   "start": 40.128,
+   "end": 40.287
+  },
+  {
+   "word": "tulus",
+   "start": 40.287,
+   "end": 40.603
+  },
+  {
+   "word": "jaga",
+   "start": 40.603,
+   "end": 40.92
+  },
+  {
+   "word": "keamanan,",
+   "start": 40.92,
+   "end": 41.49
+  },
+  {
+   "word": "atau",
+   "start": 41.7,
+   "end": 41.97
+  },
+  {
+   "word": "strategi",
+   "start": 41.97,
+   "end": 42.375
+  },
+  {
+   "word": "biar",
+   "start": 42.375,
+   "end": 42.51
+  },
+  {
+   "word": "mereka",
+   "start": 42.51,
+   "end": 42.914
+  },
+  {
+   "word": "yang",
+   "start": 42.914,
+   "end": 43.049
+  },
+  {
+   "word": "nulis",
+   "start": 43.049,
+   "end": 43.319
+  },
+  {
+   "word": "aturannya?",
+   "start": 43.319,
+   "end": 43.94
+  },
+  {
+   "word": "Tulis",
+   "start": 44.22,
+   "end": 44.482
+  },
+  {
+   "word": "pendapatmu",
+   "start": 44.482,
+   "end": 45.006
+  },
+  {
+   "word": "di",
+   "start": 45.006,
+   "end": 45.137
+  },
+  {
+   "word": "kolom",
+   "start": 45.137,
+   "end": 45.399
+  },
+  {
+   "word": "komentar.",
+   "start": 45.399,
+   "end": 45.87
+  }
+ ]
+}
