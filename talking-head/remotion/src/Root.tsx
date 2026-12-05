@@ -17,6 +17,8 @@ import { AnthropicRem } from "./reels/AnthropicRem";
 import AREM from "./reels/arem-data.json";
 import { PeringatanPqc } from "./reels/PeringatanPqc";
 import PQC from "./reels/pqc-data.json";
+import { NistPqc } from "./reels/NistPqc";
+import NIST from "./reels/nist-data.json";
 export const FPS = 30;
 export const Root = () => (
   <>
@@ -31,5 +33,6 @@ export const Root = () => (
     <Composition id="RemModel" component={RemModel} width={1080} height={1920} fps={FPS} durationInFrames={Math.round(REM.dur * FPS)} />
     <Composition id="AnthropicRem" component={AnthropicRem} width={1080} height={1920} fps={FPS} durationInFrames={Math.round(AREM.dur * FPS)} />
     <Composition id="PeringatanPqc" component={PeringatanPqc} width={1080} height={1920} fps={FPS} durationInFrames={Math.round(PQC.dur * FPS)} />
+    <Composition id="NistPqc" component={NistPqc} width={1080} height={1920} fps={FPS} durationInFrames={Math.round(NIST.dur * FPS)} />
   </>
 );
