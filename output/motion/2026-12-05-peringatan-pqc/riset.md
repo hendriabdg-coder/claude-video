@@ -1,0 +1,23 @@
+# Riset · Reel "Peringatan NSA + 8 raksasa tech: pindah ke enkripsi pasca-kuantum" (2026-12-05)
+
+VO dibuat Endrich sendiri (65,2 dtk). Claude mengecek setiap klaim di VO terhadap sumber berita, lalu memakai angka yang sama di layar.
+
+| Klaim di VO | Status | Sumber |
+|---|---|---|
+| 2 Desember, pemerintah AS (NSA) mengimbau segera pindah ke kriptografi pasca-kuantum | ✅ NSA, 2 Des 2026, menyarankan pemilik/operator/pemasok sistem keamanan nasional mempercepat transisi; menyebut temuan riset dari perusahaan AI frontier AS | The Hacker News, "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries", https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html (Des 2026); postrsa.com, https://postrsa.com/nsa-immediate-pqc-transition-2026 |
+| Google, Apple, Microsoft, Amazon, OpenAI, Anthropic, Cloudflare, Oracle mendukung penuh | ✅ Pernyataan bersama 8 perusahaan: adopsi algoritma standar PQC NIST dan "accelerate the migration as soon as possible" | CNBC, "'Do not ignore this': Tech giants urge post-quantum encryption after NSA cybersecurity warning", https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html (3 Des 2026); Al Jazeera, https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning (3 Des 2026); Silicon Republic, https://www.siliconrepublic.com/enterprise/big-tech-joins-nsa-in-urging-faster-move-to-post-quantum-cryptography |
+| Standar NIST (layar: FIPS 203/204/205) | ✅ Standar PQC final NIST Agustus 2024: FIPS 203 ML-KEM, FIPS 204 ML-DSA, FIPS 205 SLH-DSA | NIST, https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards (13 Agu 2024) |
+| CEO Cloudflare: "jangan diremehkan, ini serius" | ✅ terjemahan bebas dari "Do not ignore this" (Matthew Prince). Ia kemudian melunakkan nada: saran terbaik ikuti panduan NSA | CNBC (judul); Gizmodo, https://gizmodo.com/cloudflare-ceo-sparks-massive-crypto-sell-off-with-encryption-warning-2000848670 ; OfficeChai, https://officechai.com/ai/there-are-things-worse-than-cracking-rsa-2048-dont-underestimate-us-government-guidance-to-move-to-post-quantum-cryptography-cloudflare-ceo-matthew-prince/ |
+| Bank, data pasien, logistik, database pakai gembok yang sama: RSA & ECC | ✅ (analisis umum) RSA dan kurva eliptik adalah kriptografi kunci publik standar TLS/VPN/tanda tangan; Prince menyarankan anggap semua yang pakai RSA/ECC berpotensi terdampak | Crypto Briefing, https://cryptobriefing.com/cloudflare-ceo-post-quantum-cryptography-warning/ |
+| Disadap sekarang, disimpan, dibongkar nanti | ✅ ancaman "harvest now, decrypt later" diakui CISA/NSA/NIST | CISA-NSA-NIST, "Quantum-Readiness: Migration to Post-Quantum Cryptography", https://www.cisa.gov/sites/default/files/2023-08/Quantum%20Readiness_Final_CLEAR_508c%20%283%29.pdf (Agu 2023) |
+| Data rahasia 5-10 tahun ke depan sudah dalam bahaya | ⚠ opini/analisis Endrich, turunan logis HNDL; angka 5-10 tahun bukan dari sumber | — |
+| Internet belum jebol, pengganti sudah ada | ✅ Tim kriptografi Cloudflare: riset yang dipublikasikan "does not impact the security of deployed cryptosystems"; standar NIST sudah final | The Quantum Insider, https://thequantuminsider.com/2026/12/03/leading-tech-companies-back-faster-shift-to-post-quantum-cryptography/ (3 Des 2026) |
+| Langkah pertama: petakan sistem yang pakai enkripsi lama | ✅ sejalan dengan NCSC (tahap 1 sampai 2028: discovery) dan fact sheet CISA | NCSC, https://www.ncsc.gov.uk/guidance/pqc-migration-timelines |
+| Inggris targetkan migrasi prioritas rampung 2031 | ✅ NCSC: 2028 pemetaan, 2031 migrasi prioritas, 2035 tuntas | NCSC (di atas) |
+| Cloudflare malah 2027 | ✅ Cloudflare memajukan target fully post-quantum dari 2029 ke akhir 2027 | PostQuantum.com, https://postquantum.com/security-pqc/cloudflare-post-quantum-acceleration/ ; The Thursday Times, https://thursdaytimes.com/2026/12/04/news/international/cloudflare-post-quantum-deadline-2027-nsa-warning/ (4 Des 2026) |
+
+## Belum pasti / diperdebatkan
+- NSA tidak membuka isi "temuan AI" yang memicu imbauan. Sebagian media membaca nadanya sebagai tanda ada kekhawatiran yang belum dibuka; yang lain menekankan tidak ada ancaman langsung yang meluas. Belum ada pemecahan RSA-2048/ECC yang diumumkan.
+- Unggahan awal Prince dilaporkan sempat dihapus/diperbarui; kutipan "Do not ignore this" tetap tercatat di judul CNBC.
+- Waktu rilis pernyataan bersama berbeda antarmedia (malam 2 Des vs 3 Des). Di layar ditulis "2 DES" mengikuti VO (tanggal imbauan NSA).
+- Tabel "PETAKAN DULU" di layar adalah contoh ilustrasi (diberi label SIMULASI), bukan data perusahaan nyata.

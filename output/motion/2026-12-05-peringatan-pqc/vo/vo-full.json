@@ -1,0 +1,721 @@
+{
+ "duration": 65.228,
+ "source": "VO manual ElevenLabs dari Endrich; timing diperkirakan",
+ "words": [
+  {
+   "word": "Kalau",
+   "start": 0.0,
+   "end": 0.298
+  },
+  {
+   "word": "8",
+   "start": 0.298,
+   "end": 0.745
+  },
+  {
+   "word": "raksasa",
+   "start": 0.745,
+   "end": 1.193
+  },
+  {
+   "word": "teknologi",
+   "start": 1.193,
+   "end": 1.789
+  },
+  {
+   "word": "bilang,",
+   "start": 1.789,
+   "end": 2.177
+  },
+  {
+   "word": "pindah",
+   "start": 2.177,
+   "end": 2.475
+  },
+  {
+   "word": "secepat",
+   "start": 2.475,
+   "end": 2.922
+  },
+  {
+   "word": "mungkin,",
+   "start": 2.922,
+   "end": 3.31
+  },
+  {
+   "word": "bisnis",
+   "start": 3.57,
+   "end": 3.884
+  },
+  {
+   "word": "di",
+   "start": 3.884,
+   "end": 4.041
+  },
+  {
+   "word": "Indonesia",
+   "start": 4.041,
+   "end": 4.668
+  },
+  {
+   "word": "harus",
+   "start": 4.668,
+   "end": 4.982
+  },
+  {
+   "word": "dengar.",
+   "start": 4.982,
+   "end": 5.39
+  },
+  {
+   "word": "Tanggal",
+   "start": 5.8,
+   "end": 6.071
+  },
+  {
+   "word": "2",
+   "start": 6.071,
+   "end": 6.342
+  },
+  {
+   "word": "Desember,",
+   "start": 6.342,
+   "end": 6.83
+  },
+  {
+   "word": "Google,",
+   "start": 7.01,
+   "end": 7.59
+  },
+  {
+   "word": "Apple,",
+   "start": 7.73,
+   "end": 8.23
+  },
+  {
+   "word": "Microsoft,",
+   "start": 8.34,
+   "end": 9.04
+  },
+  {
+   "word": "Amazon,",
+   "start": 9.14,
+   "end": 9.75
+  },
+  {
+   "word": "OpenAI,",
+   "start": 9.86,
+   "end": 10.66
+  },
+  {
+   "word": "Anthropic,",
+   "start": 10.76,
+   "end": 11.39
+  },
+  {
+   "word": "Cloudflare",
+   "start": 11.58,
+   "end": 12.09
+  },
+  {
+   "word": "dan",
+   "start": 12.09,
+   "end": 12.26
+  },
+  {
+   "word": "Oracle",
+   "start": 12.26,
+   "end": 12.769
+  },
+  {
+   "word": "mendukung",
+   "start": 12.769,
+   "end": 13.279
+  },
+  {
+   "word": "penuh",
+   "start": 13.279,
+   "end": 13.619
+  },
+  {
+   "word": "imbauan",
+   "start": 13.619,
+   "end": 13.959
+  },
+  {
+   "word": "pemerintah",
+   "start": 13.959,
+   "end": 14.638
+  },
+  {
+   "word": "AS.",
+   "start": 14.638,
+   "end": 15.08
+  },
+  {
+   "word": "Segera",
+   "start": 15.32,
+   "end": 15.824
+  },
+  {
+   "word": "pakai",
+   "start": 15.824,
+   "end": 16.16
+  },
+  {
+   "word": "enkripsi",
+   "start": 16.16,
+   "end": 16.665
+  },
+  {
+   "word": "pasca-kuantum",
+   "start": 16.665,
+   "end": 17.337
+  },
+  {
+   "word": "standar",
+   "start": 17.337,
+   "end": 17.673
+  },
+  {
+   "word": "NIST.",
+   "start": 17.673,
+   "end": 18.11
+  },
+  {
+   "word": "CEO",
+   "start": 18.43,
+   "end": 18.934
+  },
+  {
+   "word": "Cloudflare",
+   "start": 18.934,
+   "end": 19.438
+  },
+  {
+   "word": "menegaskan,",
+   "start": 19.438,
+   "end": 20.21
+  },
+  {
+   "word": "jangan",
+   "start": 20.44,
+   "end": 20.782
+  },
+  {
+   "word": "diremehkan,",
+   "start": 20.782,
+   "end": 21.57
+  },
+  {
+   "word": "ini",
+   "start": 21.79,
+   "end": 22.147
+  },
+  {
+   "word": "serius.",
+   "start": 22.147,
+   "end": 22.61
+  },
+  {
+   "word": "Ini",
+   "start": 22.89,
+   "end": 23.116
+  },
+  {
+   "word": "bukan",
+   "start": 23.116,
+   "end": 23.343
+  },
+  {
+   "word": "cuma",
+   "start": 23.343,
+   "end": 23.569
+  },
+  {
+   "word": "urusan",
+   "start": 23.569,
+   "end": 23.909
+  },
+  {
+   "word": "Amerika.",
+   "start": 23.909,
+   "end": 24.43
+  },
+  {
+   "word": "Server",
+   "start": 24.72,
+   "end": 25.101
+  },
+  {
+   "word": "bank,",
+   "start": 25.101,
+   "end": 25.406
+  },
+  {
+   "word": "data",
+   "start": 25.406,
+   "end": 25.787
+  },
+  {
+   "word": "pasien,",
+   "start": 25.787,
+   "end": 26.283
+  },
+  {
+   "word": "sistem",
+   "start": 26.283,
+   "end": 26.664
+  },
+  {
+   "word": "logistik,",
+   "start": 26.664,
+   "end": 27.35
+  },
+  {
+   "word": "sampai",
+   "start": 27.45,
+   "end": 27.744
+  },
+  {
+   "word": "database",
+   "start": 27.744,
+   "end": 28.332
+  },
+  {
+   "word": "perusahaan",
+   "start": 28.332,
+   "end": 28.921
+  },
+  {
+   "word": "di",
+   "start": 28.921,
+   "end": 29.068
+  },
+  {
+   "word": "sini,",
+   "start": 29.068,
+   "end": 29.45
+  },
+  {
+   "word": "semuanya",
+   "start": 29.45,
+   "end": 29.891
+  },
+  {
+   "word": "pakai",
+   "start": 29.891,
+   "end": 30.185
+  },
+  {
+   "word": "gembok",
+   "start": 30.185,
+   "end": 30.479
+  },
+  {
+   "word": "digital",
+   "start": 30.479,
+   "end": 30.921
+  },
+  {
+   "word": "yang",
+   "start": 30.921,
+   "end": 31.068
+  },
+  {
+   "word": "sama.",
+   "start": 31.068,
+   "end": 31.45
+  },
+  {
+   "word": "RSA",
+   "start": 31.75,
+   "end": 32.35
+  },
+  {
+   "word": "dan",
+   "start": 32.35,
+   "end": 32.55
+  },
+  {
+   "word": "ECC.",
+   "start": 32.55,
+   "end": 33.27
+  },
+  {
+   "word": "Ancamannya",
+   "start": 33.54,
+   "end": 34.069
+  },
+  {
+   "word": "sudah",
+   "start": 34.069,
+   "end": 34.334
+  },
+  {
+   "word": "jalan",
+   "start": 34.334,
+   "end": 34.599
+  },
+  {
+   "word": "dari",
+   "start": 34.599,
+   "end": 34.864
+  },
+  {
+   "word": "sekarang.",
+   "start": 34.864,
+   "end": 35.34
+  },
+  {
+   "word": "Data",
+   "start": 35.59,
+   "end": 35.855
+  },
+  {
+   "word": "disadap",
+   "start": 35.855,
+   "end": 36.251
+  },
+  {
+   "word": "hari",
+   "start": 36.251,
+   "end": 36.516
+  },
+  {
+   "word": "ini,",
+   "start": 36.516,
+   "end": 36.86
+  },
+  {
+   "word": "disimpan",
+   "start": 36.96,
+   "end": 37.413
+  },
+  {
+   "word": "bertahun-tahun,",
+   "start": 37.413,
+   "end": 38.26
+  },
+  {
+   "word": "lalu",
+   "start": 38.41,
+   "end": 38.697
+  },
+  {
+   "word": "dibongkar",
+   "start": 38.697,
+   "end": 39.127
+  },
+  {
+   "word": "begitu",
+   "start": 39.127,
+   "end": 39.557
+  },
+  {
+   "word": "tekniknya",
+   "start": 39.557,
+   "end": 39.987
+  },
+  {
+   "word": "matang.",
+   "start": 39.987,
+   "end": 40.36
+  },
+  {
+   "word": "Jadi",
+   "start": 40.61,
+   "end": 41.074
+  },
+  {
+   "word": "data",
+   "start": 41.074,
+   "end": 41.538
+  },
+  {
+   "word": "yang",
+   "start": 41.538,
+   "end": 41.77
+  },
+  {
+   "word": "harus",
+   "start": 41.77,
+   "end": 42.234
+  },
+  {
+   "word": "rahasia",
+   "start": 42.234,
+   "end": 42.93
+  },
+  {
+   "word": "5-10",
+   "start": 43.02,
+   "end": 43.599
+  },
+  {
+   "word": "tahun",
+   "start": 43.599,
+   "end": 43.83
+  },
+  {
+   "word": "ke",
+   "start": 43.83,
+   "end": 43.946
+  },
+  {
+   "word": "depan,",
+   "start": 43.946,
+   "end": 44.247
+  },
+  {
+   "word": "sebenarnya",
+   "start": 44.247,
+   "end": 44.71
+  },
+  {
+   "word": "sudah",
+   "start": 44.71,
+   "end": 44.942
+  },
+  {
+   "word": "dalam",
+   "start": 44.942,
+   "end": 45.173
+  },
+  {
+   "word": "bahaya.",
+   "start": 45.173,
+   "end": 45.59
+  },
+  {
+   "word": "Kabar",
+   "start": 45.94,
+   "end": 46.268
+  },
+  {
+   "word": "baiknya,",
+   "start": 46.268,
+   "end": 46.694
+  },
+  {
+   "word": "internet",
+   "start": 46.694,
+   "end": 47.186
+  },
+  {
+   "word": "belum",
+   "start": 47.186,
+   "end": 47.514
+  },
+  {
+   "word": "jebol,",
+   "start": 47.514,
+   "end": 47.94
+  },
+  {
+   "word": "dan",
+   "start": 48.08,
+   "end": 48.233
+  },
+  {
+   "word": "penggantinya",
+   "start": 48.233,
+   "end": 48.846
+  },
+  {
+   "word": "sudah",
+   "start": 48.846,
+   "end": 49.152
+  },
+  {
+   "word": "ada.",
+   "start": 49.152,
+   "end": 49.55
+  },
+  {
+   "word": "Langkah",
+   "start": 49.85,
+   "end": 50.123
+  },
+  {
+   "word": "pertama,",
+   "start": 50.123,
+   "end": 50.615
+  },
+  {
+   "word": "bukan",
+   "start": 50.615,
+   "end": 50.888
+  },
+  {
+   "word": "beli",
+   "start": 50.888,
+   "end": 51.162
+  },
+  {
+   "word": "alat",
+   "start": 51.162,
+   "end": 51.435
+  },
+  {
+   "word": "mahal.",
+   "start": 51.435,
+   "end": 51.79
+  },
+  {
+   "word": "Langkah",
+   "start": 52.05,
+   "end": 52.339
+  },
+  {
+   "word": "pertama",
+   "start": 52.339,
+   "end": 52.772
+  },
+  {
+   "word": "adalah",
+   "start": 52.772,
+   "end": 53.205
+  },
+  {
+   "word": "memetakan",
+   "start": 53.205,
+   "end": 53.783
+  },
+  {
+   "word": "dulu",
+   "start": 53.783,
+   "end": 54.072
+  },
+  {
+   "word": "sistem",
+   "start": 54.072,
+   "end": 54.36
+  },
+  {
+   "word": "mana",
+   "start": 54.36,
+   "end": 54.649
+  },
+  {
+   "word": "saja",
+   "start": 54.649,
+   "end": 54.938
+  },
+  {
+   "word": "yang",
+   "start": 54.938,
+   "end": 55.083
+  },
+  {
+   "word": "pakai",
+   "start": 55.083,
+   "end": 55.371
+  },
+  {
+   "word": "enkripsi",
+   "start": 55.371,
+   "end": 55.805
+  },
+  {
+   "word": "lama.",
+   "start": 55.805,
+   "end": 56.18
+  },
+  {
+   "word": "Inggris",
+   "start": 56.45,
+   "end": 56.766
+  },
+  {
+   "word": "menargetkan",
+   "start": 56.766,
+   "end": 57.397
+  },
+  {
+   "word": "migrasi",
+   "start": 57.397,
+   "end": 57.871
+  },
+  {
+   "word": "prioritas",
+   "start": 57.871,
+   "end": 58.344
+  },
+  {
+   "word": "rampung",
+   "start": 58.344,
+   "end": 58.66
+  },
+  {
+   "word": "2031.",
+   "start": 58.66,
+   "end": 59.86
+  },
+  {
+   "word": "Cloudflare",
+   "start": 60.12,
+   "end": 60.551
+  },
+  {
+   "word": "malah",
+   "start": 60.551,
+   "end": 60.838
+  },
+  {
+   "word": "2027.",
+   "start": 60.838,
+   "end": 61.93
+  },
+  {
+   "word": "Kita",
+   "start": 62.25,
+   "end": 62.489
+  },
+  {
+   "word": "mulai",
+   "start": 62.489,
+   "end": 62.729
+  },
+  {
+   "word": "kapan?",
+   "start": 62.729,
+   "end": 63.04
+  },
+  {
+   "word": "Sektor",
+   "start": 63.27,
+   "end": 63.499
+  },
+  {
+   "word": "apa",
+   "start": 63.499,
+   "end": 63.729
+  },
+  {
+   "word": "yang",
+   "start": 63.729,
+   "end": 63.844
+  },
+  {
+   "word": "paling",
+   "start": 63.844,
+   "end": 64.073
+  },
+  {
+   "word": "mendesak",
+   "start": 64.073,
+   "end": 64.417
+  },
+  {
+   "word": "menurut",
+   "start": 64.417,
+   "end": 64.762
+  },
+  {
+   "word": "kamu?",
+   "start": 64.762,
+   "end": 65.06
+  }
+ ]
+}
