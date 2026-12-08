@@ -19,6 +19,8 @@ import { PeringatanPqc } from "./reels/PeringatanPqc";
 import PQC from "./reels/pqc-data.json";
 import { NistPqc } from "./reels/NistPqc";
 import NIST from "./reels/nist-data.json";
+import { RapMonster } from "./reels/RapMonster";
+import RAP from "./reels/rap-data.json";
 export const FPS = 30;
 export const Root = () => (
   <>
@@ -34,5 +36,7 @@ export const Root = () => (
     <Composition id="AnthropicRem" component={AnthropicRem} width={1080} height={1920} fps={FPS} durationInFrames={Math.round(AREM.dur * FPS)} />
     <Composition id="PeringatanPqc" component={PeringatanPqc} width={1080} height={1920} fps={FPS} durationInFrames={Math.round(PQC.dur * FPS)} />
     <Composition id="NistPqc" component={NistPqc} width={1080} height={1920} fps={FPS} durationInFrames={Math.round(NIST.dur * FPS)} />
+    {/* lyric video "lirik sebagai kode" (2026-12-08) */}
+    <Composition id="RapMonster" component={RapMonster} width={1080} height={1920} fps={FPS} durationInFrames={Math.floor(RAP.dur * FPS)} />
   </>
 );
