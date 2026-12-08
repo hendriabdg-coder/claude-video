@@ -9,3 +9,5 @@
 - **Durasi video:** 51,6 dtk (lagu 49,9 dtk + kartu penutup "GWS62 · Ecko Show" tanpa suara ±1,7 dtk).
 - **Hak cipta:** Endrich menyatakan sudah punya izin. Lirik bertema politik/sosial sensitif ("diperkosa", kerusuhan antarsuku) ditampilkan apa adanya sesuai lirik asli.
 - **File kerja:** `motion/proyek/2026-12-08-gws62/` (align.py, linestart.py, code.py, lirik.txt, transkrip). Komposisi Remotion `Gws62`.
+- **Revisi glitch (2026-12-08):** frame kotak-kotak/kedip berasal dari render Chromium paralel (`--concurrency=4`) pada layer 3D besar + blur. Render ulang `--concurrency=1` → 0 frame rusak (dicek otomatis: tidak ada frame yang beda tajam dari frame sebelum & sesudahnya; lonjakan beda terbesar turun dari 23,6 ke 12,9 = munculnya kata raksasa). Sekalian dihaluskan: sirene (fade sinus, bukan on/off), redup panel & warna tema antar bait (transisi 0,7 dtk), blur antarbaris pindah bertahap, getaran kata raksasa lebih kecil, kedip bara diperlambat, kata raksasa masuk lebih lembut.
+- **Catatan render:** komposisi berat seperti ini sebaiknya selalu dirender `--concurrency=1` (atau 2 lalu dicek dengan detektor glitch).

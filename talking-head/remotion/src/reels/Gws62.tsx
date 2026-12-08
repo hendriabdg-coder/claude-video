@@ -77,6 +77,13 @@ const WPOS = (() => {
 const LINE_T0 = D.lines.map((l: { w0: number }) => WORDS[l.w0].t);
 const lineAt = (t: number) => { let k = 0; for (let i = 0; i < LINE_T0.length; i++) if (LINE_T0[i] <= t + 0.05) k = i; return k; };
 const wordAt = (t: number) => { let k = 0; for (let i = 0; i < WORDS.length; i++) if (WORDS[i].t <= t) k = i; return k; };
+const focusW = (t: number) => {   // bobot halus tiap panel (jumlah 1): transisi 0,7 dtk sebelum bait berikut
+  const w = PANELS.map((P, i) => ease(t, P.t0 - 1.0, P.t0 - 0.3) * (i + 1 < PANELS.length ? 1 - ease(t, PANELS[i + 1].t0 - 1.0, PANELS[i + 1].t0 - 0.3) : 1));
+  if (t < PANELS[0].t0 - 1.0) w[0] = 1;
+  const s = w.reduce((a, b) => a + b, 0) || 1; return w.map((v) => v / s);
+};
+const hex = (c: string) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16));
+const lerpC = (cs: string[], w: number[]) => { const v = [0, 0, 0]; cs.forEach((c, i) => hex(c).forEach((x, j) => (v[j] += x * w[i]))); return `rgb(${v.map(Math.round).join(",")})`; };
 const panelAt = (t: number) => { let k = 0; PANELS.forEach((P, i) => { if (t >= P.t0 - 1.0) k = i; }); return k; };
 
 const useCamera = (t: number) => {
@@ -118,7 +125,7 @@ const Embers: React.FC<{ t: number; acc: string; n: number }> = ({ t, acc, n }) 
       const sz = big ? 20 + rnd(i + 2) * 26 : 3 + rnd(i + 2) * 7; const ash = i % 4 === 3;
       return <div key={i} style={{ position: "absolute", left: x, top: y, width: sz, height: ash ? sz * 0.6 : sz, borderRadius: ash ? 2 : "50%",
         background: ash ? "#3a302c" : `radial-gradient(circle, #FFE1C2 0%, ${acc} 45%, rgba(0,0,0,0) 72%)`,
-        opacity: (ash ? 0.55 : 0.5 + 0.45 * Math.sin(t * (6 + rnd(i) * 8) + i * 3)) * (big ? 0.5 : 0.9), filter: big ? "blur(7px)" : "blur(0.5px)",
+        opacity: (ash ? 0.55 : 0.6 + 0.3 * Math.sin(t * (1.5 + rnd(i) * 2.5) + i * 3)) * (big ? 0.5 : 0.9), filter: big ? "blur(7px)" : "blur(0.5px)",
         transform: ash ? `rotate(${t * 90 + i * 40}deg)` : undefined }} />;
     })}
   </AbsoluteFill>
@@ -135,16 +142,16 @@ const Smoke: React.FC<{ t: number; amt: number; tint: string }> = ({ t, amt, tin
 );
 
 // ---------- panel editor
-const PanelView: React.FC<{ P: Panel; pi: number; t: number; act: number; activeRow: number; activePanel: number }> = ({ P, pi, t, act, activeRow, activePanel }) => {
+const PanelView: React.FC<{ P: Panel; pi: number; t: number; act: number; activeRow: number; activePanel: number; focus: number; rowF: number }> = ({ P, pi, t, act, activeRow, activePanel, focus, rowF }) => {
   const th = THEME[P.f.lang];
   const appear = ease(t, P.t0 - 1.1, P.t0 - 0.4);
   if (appear <= 0) return null;
   const height = P.rows.length * LH;
   const isAP = pi === activePanel;
-  const dim = isAP ? 0 : Math.min(1, Math.abs(pi - activePanel));
+  const dim = 1 - focus;
   return (
     <div style={{ position: "absolute", left: P.x, top: P.y, width: P.w, height, fontFamily: "JBM", fontWeight: 700, fontSize: FS, whiteSpace: "pre",
-      opacity: appear * (1 - dim * 0.55), filter: dim ? `blur(${dim * 5}px)` : undefined,
+      opacity: appear * (1 - dim * 0.55), filter: dim > 0.02 ? `blur(${dim * 4}px)` : undefined,
       transform: `translateZ(${(1 - appear) * -900}px) rotateX(${(1 - appear) * 50}deg)`, transformOrigin: "50% 0" }}>
       <div style={{ position: "absolute", left: 0, top: -150, width: P.w, height: height + 250, borderRadius: 28, background: th.panel, border: `2px solid ${th.acc}44`,
         boxShadow: `0 0 160px ${th.acc}22, 0 60px 160px rgba(0,0,0,.8)` }}>
@@ -156,10 +163,10 @@ const PanelView: React.FC<{ P: Panel; pi: number; t: number; act: number; active
       {P.rows.map((r, ri) => {
         if (!r.cells.some((c) => c.reveal <= t)) return null;
         const isAct = isAP && ri === activeRow;
-        const dist = isAP ? Math.abs(ri - activeRow) : 2;
-        const blur = Math.min(6, dist * 1.6);
+        const dist = isAP ? Math.abs(ri - rowF) : 2;
+        const blur = Math.min(5, dist * 1.4);
         return (
-          <div key={ri} style={{ position: "absolute", left: 0, top: ri * LH, height: LH, width: P.w, filter: blur > 0.2 ? `blur(${blur}px)` : undefined, opacity: isAct ? 1 : Math.max(0.35, 1 - dist * 0.17) }}>
+          <div key={ri} style={{ position: "absolute", left: 0, top: ri * LH, height: LH, width: P.w, filter: blur > 0.3 ? `blur(${blur.toFixed(1)}px)` : undefined, opacity: Math.max(0.35, 1 - Math.max(0, dist - 0.15) * 0.17) }}>
             {isAct && <div style={{ position: "absolute", left: -400, right: -1200, top: 0, bottom: 0, background: `linear-gradient(90deg, ${th.acc}38, ${th.acc}1c 60%, rgba(0,0,0,0))`, borderLeft: `8px solid ${th.acc}` }} />}
             <div style={{ position: "absolute", left: 0, width: GUT - 28, lineHeight: `${LH}px`, textAlign: "right", color: isAct ? th.acc2 : K.gut, fontWeight: 500, fontSize: FS * 0.78 }}>{r.num}</div>
             <div style={{ position: "absolute", left: GUT + PADX, top: 0, lineHeight: `${LH}px` }}>
@@ -197,16 +204,16 @@ const BigWords: React.FC<{ t: number }> = ({ t }) => (
       if (t < a - 0.02 || t > end + 0.25) return null;
       const life = t - a;
       const th = THEME[PANELS[WPOS[b.w].panel].f.lang];
-      const inP = ease(life, 0, 0.14), outP = ease(t, end, end + 0.25);
+      const inP = ease(life, 0, 0.2), outP = ease(t, end, end + 0.3);
       const top = k % 2 ? 1110 : 360;
       const len = b.text.length;
       const size = Math.min(230, 940 / (len * 0.74));
       const hollow = k % 3 === 1;
-      const sc = (2.1 - 1.1 * inP) * (1 + life * 0.05) * (1 - outP * 0.4);
+      const sc = (1.6 - 0.6 * inP) * (1 + life * 0.04) * (1 - outP * 0.25);
       const skew = k % 2 ? -6 : 5;
       return (
         <div key={k} style={{ position: "absolute", left: 0, right: 0, top, textAlign: "center", opacity: inP * (1 - outP), transform: `scale(${sc}) skewY(${skew * 0.3}deg) rotate(${skew * 0.4}deg)`,
-          filter: inP < 1 ? `blur(${(1 - inP) * 10}px)` : undefined }}>
+          filter: inP < 0.98 ? `blur(${((1 - inP) * 6).toFixed(1)}px)` : undefined }}>
           <div style={{ fontFamily: "IDBlack", fontSize: size, lineHeight: 0.95, letterSpacing: "-0.02em",
             color: hollow ? "transparent" : th.acc, WebkitTextStroke: hollow ? `4px ${th.acc}` : `2px rgba(255,255,255,.35)`,
             textShadow: hollow ? `0 0 40px ${th.acc}88` : `0 0 60px ${th.acc}aa, 0 10px 0 rgba(0,0,0,.5)` }}>{b.text}</div>
@@ -248,6 +255,11 @@ export const Gws62: React.FC = () => {
   const act = wordAt(t), line = lineAt(t), ap = panelAt(t);
   const activeRow = t < WORDS[0].t ? 1 : WPOS[act].row;
   const lang = PANELS[ap].f.lang, th = THEME[lang];
+  const fw = focusW(t);
+  const acc = lerpC(PANELS.map((P) => THEME[P.f.lang].acc), fw);
+  // baris aktif pecahan (blur antarbaris berpindah halus)
+  const prevW = WORDS[Math.max(0, WORDS.findIndex((w) => w.line === line) - 1)];
+  const rowPrev = WPOS[WORDS.indexOf(prevW)].panel === WPOS[act].panel ? WPOS[WORDS.indexOf(prevW)].row : WPOS[act].row;
   const cam = useCamera(t);
   const a0 = ANG(Math.max(0, line - 1)), a1 = ANG(line);
   const k = ease(t, LINE_T0[line], LINE_T0[line] + 0.55);
@@ -263,36 +275,40 @@ export const Gws62: React.FC = () => {
   sc = sc * (1 - out) + 0.3 * out; ry = ry * (1 - out) + -16 * out; rx = rx * (1 - out) + 8 * out; rz = rz * (1 - out);
   // guncangan di kata keras
   const hit = BIG.find((b) => t >= WORDS[b.w].t && t < WORDS[b.w].t + 0.25);
-  const shake = hit ? Math.sin(t * 110) * 9 * (1 - (t - WORDS[hit.w].t) / 0.25) : 0;
+  const shake = hit ? Math.sin((t - WORDS[hit.w].t) * 40) * 4 * (1 - (t - WORDS[hit.w].t) / 0.25) : 0;
   // sirene (Java), langit memerah (Python), merah darah (Rust)
-  const siren = lang === "java" && t < PANELS[1].t0 - 0.5 ? 1 : 0;
-  const sirenPh = Math.floor(t * 2.2) % 2;
+  const siren = fw[0];
+  const sirenPh = 0.5 + 0.5 * Math.sin(t * Math.PI * 1.6);
   const skyRed = ease(t, WORDS.findIndex((w) => /memerah/.test(w.w)) >= 0 ? WORDS[WORDS.findIndex((w) => /memerah/.test(w.w))].t : 999, 999 + 1) ;
   const memT = WORDS[WORDS.findIndex((w) => /memerah/.test(w.w))].t;
-  const red = ease(t, memT - 0.1, memT + 0.8) * (1 - ease(t, PANELS[2].t0 - 0.6, PANELS[2].t0)) * 0.2 + (lang === "rust" ? 0.08 : 0);
+  const red = ease(t, memT - 0.1, memT + 0.8) * (1 - ease(t, PANELS[2].t0 - 0.6, PANELS[2].t0)) * 0.2 + fw[2] * 0.08;
   void skyRed;
   const endFade = ease(t, DUR - 1.4, DUR - 0.3);
   return (
     <AbsoluteFill style={{ background: K.bg, overflow: "hidden" }}>
       <Audio src={staticFile("gws/song.mp3")} />
-      <AbsoluteFill style={{ background: `radial-gradient(90% 60% at 50% 72%, ${th.acc}30 0%, rgba(0,0,0,0) 70%)` }} />
-      <Smoke t={t} amt={lang === "python" ? 0.9 : 0.45} tint={lang === "python" ? "rgba(150,120,100,.35)" : "rgba(120,60,60,.25)"} />
+      <AbsoluteFill style={{ background: `radial-gradient(90% 60% at 50% 72%, ${acc.replace('rgb(', 'rgba(').replace(')', ',.19)')} 0%, rgba(0,0,0,0) 70%)` }} />
+      <Smoke t={t} amt={0.45 + fw[1] * 0.45} tint="rgba(140,95,80,.3)" />
       <AbsoluteFill style={{ background: `rgba(220,30,10,${red})`, pointerEvents: "none" }} />
       <AbsoluteFill style={{ perspective: 1300, perspectiveOrigin: "50% 45%", transform: `translate(${shake}px, ${shake * 0.5}px)` }}>
         <div style={{ position: "absolute", left: 0, top: 0, transformOrigin: "0 0", transformStyle: "preserve-3d",
           transform: `translate(480px, 930px) rotateX(${rx}deg) rotateY(${ry}deg) rotateZ(${rz}deg) scale(${sc}) translate(${-cx}px, ${-cy}px)` }}>
-          {PANELS.map((P, pi) => <PanelView key={pi} P={P} pi={pi} t={t} act={act} activeRow={pi === ap ? activeRow : -9} activePanel={out > 0.2 ? -1 : ap} />)}
+          {PANELS.map((P, pi) => <PanelView key={pi} P={P} pi={pi} t={t} act={act} activeRow={pi === ap ? activeRow : -9} activePanel={ap}
+            focus={Math.max(fw[pi], out)} rowF={rowPrev + (activeRow - rowPrev) * Math.min(1, k)} />)}
         </div>
       </AbsoluteFill>
-      {siren > 0 && <AbsoluteFill style={{ pointerEvents: "none", background: sirenPh ? "radial-gradient(60% 40% at 0% 0%, rgba(255,40,40,.35), rgba(0,0,0,0) 70%)" : "radial-gradient(60% 40% at 100% 0%, rgba(50,110,255,.35), rgba(0,0,0,0) 70%)" }} />}
-      <Embers t={t} acc={th.acc} n={lang === "java" ? 40 : 70} />
+      {siren > 0.01 && <>
+        <AbsoluteFill style={{ pointerEvents: "none", opacity: siren * sirenPh, background: "radial-gradient(60% 40% at 0% 0%, rgba(255,40,40,.32), rgba(0,0,0,0) 70%)" }} />
+        <AbsoluteFill style={{ pointerEvents: "none", opacity: siren * (1 - sirenPh), background: "radial-gradient(60% 40% at 100% 0%, rgba(50,110,255,.32), rgba(0,0,0,0) 70%)" }} />
+      </>}
+      <Embers t={t} acc={acc} n={60} />
       <BigWords t={t} />
       <Terminal t={t} />
       <AbsoluteFill style={{ background: "radial-gradient(120% 80% at 50% 50%, rgba(0,0,0,0) 55%, rgba(0,0,0,.78) 100%)", pointerEvents: "none" }} />
       <div style={{ position: "absolute", left: 60, top: 262, fontFamily: "JBM", fontWeight: 700, fontSize: 26, letterSpacing: ".08em", color: "#E9DCCF", opacity: 0.85 }}>
-        <span style={{ color: th.acc }}>♪</span> Ecko Show · GWS62</div>
+        <span style={{ color: acc }}>♪</span> Ecko Show · GWS62</div>
       <div style={{ position: "absolute", left: 0, right: 0, top: 1525, textAlign: "center", fontFamily: "IDBlack", fontSize: 36, color: "#F4ECE2", opacity: 0.9 }}>
-        Endrich<span style={{ color: th.acc }}>Tech</span></div>
+        Endrich<span style={{ color: acc }}>Tech</span></div>
       <AbsoluteFill style={{ background: `rgba(7,5,6,${endFade * 0.88})`, display: "flex", alignItems: "center", justifyContent: "center", flexDirection: "column", opacity: ease(t, VEND + 1.6, VEND + 2.1) }}>
         <div style={{ fontFamily: "IDBlack", fontSize: 170, color: THEME.rust.acc, letterSpacing: "-0.02em", textShadow: `0 0 60px ${THEME.rust.acc}88` }}>GWS62</div>
         <div style={{ fontFamily: "JBM", fontWeight: 700, fontSize: 38, color: K.base, marginTop: 10 }}>Ecko Show</div>
