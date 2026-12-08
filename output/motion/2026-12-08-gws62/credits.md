@@ -7,5 +7,4 @@
 | Font kode | JetBrains Mono (@fontsource) | SIL OFL 1.1 |
 | Font kata raksasa & watermark | Inter Display | SIL OFL |
 | Pemisahan vokal (untuk timing saja) | UVR-MDX-NET-Voc_FT via sherpa-onnx | open source |
-| Ikon bahasa (☕ 🐍 🦀) | emoji sistem | — (bukan logo resmi Java/Python/Rust) |
 | Visual lain (panel editor 3D, kata raksasa, terminal, sirene, asap, bara) | Dibuat sendiri (Remotion, CSS 3D) | — |

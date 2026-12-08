@@ -1,16 +1,16 @@
-# Lirik GWS62 -> kode tiga bahasa (Java, Python, Rust). Kata lirik muncul berurutan di template; tanda baca diabaikan.
+# Lirik GWS62 -> kode bergaya tiga bahasa (gaya Java, Python, Rust; nama bahasa tidak ditampilkan). Kata lirik muncul berurutan di template; tanda baca diabaikan.
 # Hasil: D["code"] (segmen per baris lirik) + D["files"] (file, bahasa, header/penutup, baris lirik) ke gws-data.json.
 import json, re
 from pathlib import Path
 HERE = Path(__file__).resolve().parent
 OUT = HERE.parents[2] / "talking-head/remotion/src/reels/gws-data.json"
 FILES = [
-    {"name": "Kerusuhan.java", "lang": "java", "head": ["public class Kerusuhan {"], "tail": ["}"], "lines": [0, 1, 2, 3], "ind": 4,
-     "run": ["$ javac Kerusuhan.java", "Kerusuhan.java:5: error: darurat norma", "1 error"]},
-    {"name": "tanah_air.py", "lang": "python", "head": ["def tanah_air():"], "tail": [], "lines": [4, 5, 6, 7], "ind": 4,
-     "run": ["$ python tanah_air.py", "Traceback (most recent call last):", "HutanError: langit memerah"]},
-    {"name": "negeri.rs", "lang": "rust", "head": ["fn main() {"], "tail": ["}"], "lines": [8, 9, 10, 11], "ind": 4,
-     "run": ["$ cargo run", "thread 'main' panicked at src/negeri.rs:5", "rakyat yang menampung duka"]},
+    {"name": "kerusuhan", "lang": "java", "head": ["public class Kerusuhan {"], "tail": ["}"], "lines": [0, 1, 2, 3], "ind": 4,
+     "run": ["$ run kerusuhan", "kerusuhan:5: error: darurat norma", "1 error"]},
+    {"name": "tanah_air", "lang": "python", "head": ["def tanah_air():"], "tail": [], "lines": [4, 5, 6, 7], "ind": 4,
+     "run": ["$ run tanah_air", "Traceback (most recent call last):", "HutanError: langit memerah"]},
+    {"name": "negeri", "lang": "rust", "head": ["fn main() {"], "tail": ["}"], "lines": [8, 9, 10, 11], "ind": 4,
+     "run": ["$ run negeri", "thread 'main' panicked at negeri:5", "rakyat yang menampung duka"]},
 ]
 CODE = [
     'Kerusuhan dipicu = hanya("gara-gara", isu);',

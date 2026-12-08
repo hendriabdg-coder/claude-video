@@ -1,5 +1,5 @@
-// Lyric video 9:16 · "GWS62" Ecko Show (bait Kerusuhan-Petinggi), variasi "lirik sebagai kode" dengan TIGA bahasa:
-// bait 1 Java (Kerusuhan.java), bait 2 Python (tanah_air.py), bait 3 Rust (negeri.rs, ditutup panic!).
+// Lyric video 9:16 · "GWS62" Ecko Show (bait Kerusuhan-Petinggi), variasi "lirik sebagai kode" dengan TIGA gaya penulisan:
+// bait 1 bergaya Java (kerusuhan), bait 2 bergaya Python (tanah_air), bait 3 bergaya Rust (negeri, ditutup panic!). Nama bahasa tidak ditampilkan.
 // Data: motion/proyek/2026-12-08-gws62/align.py + code.py -> gws-data.json.
 // Efek besar-kecil: kata kode kecil diketik sinkron vokal (kata aktif membesar), 19 kata kunci "meledak" jadi teks raksasa,
 // terminal kecil menjalankan tiap file di jeda antar bait. Tema per bait: sirene merah-biru (Java), asap-api (Python), merah darah (Rust).
@@ -150,9 +150,8 @@ const PanelView: React.FC<{ P: Panel; pi: number; t: number; act: number; active
         boxShadow: `0 0 160px ${th.acc}22, 0 60px 160px rgba(0,0,0,.8)` }}>
         <div style={{ position: "absolute", left: 30, top: 32, display: "flex", gap: 16 }}>{["#ff5f57", "#febc2e", "#28c840"].map((c) => <i key={c} style={{ width: 22, height: 22, borderRadius: 11, background: c, display: "block" }} />)}</div>
         <div style={{ position: "absolute", left: 140, top: 16, padding: "8px 24px", borderRadius: 10, background: "rgba(255,255,255,.05)", border: `2px solid ${th.acc}66`,
-          fontSize: 30, fontWeight: 700, color: K.base }}>{th.icon} {P.f.name}</div>
-        <div style={{ position: "absolute", right: 34, top: 22, padding: "6px 18px", borderRadius: 30, background: th.acc, color: "#120808", fontSize: 26, fontWeight: 800 }}>{th.label}</div>
-        <div style={{ position: "absolute", left: 30, bottom: 24, fontSize: 26, fontWeight: 500, color: K.gut }}>⎇ main · UTF-8 · {th.label}</div>
+          fontSize: 30, fontWeight: 700, color: K.base }}>{P.f.name}</div>
+        <div style={{ position: "absolute", left: 30, bottom: 24, fontSize: 26, fontWeight: 500, color: K.gut }}>⎇ main · UTF-8</div>
       </div>
       {P.rows.map((r, ri) => {
         if (!r.cells.some((c) => c.reveal <= t)) return null;
@@ -292,14 +291,11 @@ export const Gws62: React.FC = () => {
       <AbsoluteFill style={{ background: "radial-gradient(120% 80% at 50% 50%, rgba(0,0,0,0) 55%, rgba(0,0,0,.78) 100%)", pointerEvents: "none" }} />
       <div style={{ position: "absolute", left: 60, top: 262, fontFamily: "JBM", fontWeight: 700, fontSize: 26, letterSpacing: ".08em", color: "#E9DCCF", opacity: 0.85 }}>
         <span style={{ color: th.acc }}>♪</span> Ecko Show · GWS62</div>
-      <div style={{ position: "absolute", right: 60, top: 262, fontFamily: "JBM", fontWeight: 800, fontSize: 24, color: "#150707", background: th.acc, padding: "4px 14px", borderRadius: 20 }}>
-        {th.icon} {th.label}</div>
       <div style={{ position: "absolute", left: 0, right: 0, top: 1525, textAlign: "center", fontFamily: "IDBlack", fontSize: 36, color: "#F4ECE2", opacity: 0.9 }}>
         Endrich<span style={{ color: th.acc }}>Tech</span></div>
       <AbsoluteFill style={{ background: `rgba(7,5,6,${endFade * 0.88})`, display: "flex", alignItems: "center", justifyContent: "center", flexDirection: "column", opacity: ease(t, VEND + 1.6, VEND + 2.1) }}>
         <div style={{ fontFamily: "IDBlack", fontSize: 170, color: THEME.rust.acc, letterSpacing: "-0.02em", textShadow: `0 0 60px ${THEME.rust.acc}88` }}>GWS62</div>
         <div style={{ fontFamily: "JBM", fontWeight: 700, fontSize: 38, color: K.base, marginTop: 10 }}>Ecko Show</div>
-        <div style={{ fontFamily: "JBM", fontWeight: 500, fontSize: 26, color: K.pn, marginTop: 22 }}>☕ Java · 🐍 Python · 🦀 Rust</div>
       </AbsoluteFill>
     </AbsoluteFill>
   );
