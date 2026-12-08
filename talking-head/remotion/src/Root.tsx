@@ -21,6 +21,8 @@ import { NistPqc } from "./reels/NistPqc";
 import NIST from "./reels/nist-data.json";
 import { RapMonster } from "./reels/RapMonster";
 import RAP from "./reels/rap-data.json";
+import { Gws62 } from "./reels/Gws62";
+import GWS from "./reels/gws-data.json";
 export const FPS = 30;
 export const Root = () => (
   <>
@@ -38,5 +40,6 @@ export const Root = () => (
     <Composition id="NistPqc" component={NistPqc} width={1080} height={1920} fps={FPS} durationInFrames={Math.round(NIST.dur * FPS)} />
     {/* lyric video "lirik sebagai kode" (2026-12-08) */}
     <Composition id="RapMonster" component={RapMonster} width={1080} height={1920} fps={FPS} durationInFrames={Math.floor(RAP.dur * FPS)} />
+    <Composition id="Gws62" component={Gws62} width={1080} height={1920} fps={FPS} durationInFrames={Math.round((GWS.words[GWS.words.length - 1].e + 2.6) * FPS)} />
   </>
 );
