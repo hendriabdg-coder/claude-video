@@ -23,6 +23,8 @@ import { RapMonster } from "./reels/RapMonster";
 import RAP from "./reels/rap-data.json";
 import { Gws62 } from "./reels/Gws62";
 import GWS from "./reels/gws-data.json";
+import { ProfilEndrich } from "./reels/ProfilEndrich";
+import PROFIL from "./reels/profil-data.json";
 export const FPS = 30;
 export const Root = () => (
   <>
@@ -41,5 +43,7 @@ export const Root = () => (
     {/* lyric video "lirik sebagai kode" (2026-12-08) */}
     <Composition id="RapMonster" component={RapMonster} width={1080} height={1920} fps={FPS} durationInFrames={Math.floor(RAP.dur * FPS)} />
     <Composition id="Gws62" component={Gws62} width={1080} height={1920} fps={FPS} durationInFrames={Math.round((GWS.words[GWS.words.length - 1].e + 2.6) * FPS)} />
+    {/* reel perkenalan gaya portofolio titik merah (2026-12-10) */}
+    <Composition id="ProfilEndrich" component={ProfilEndrich} width={1080} height={1920} fps={FPS} durationInFrames={Math.round(PROFIL.dur * FPS)} />
   </>
 );
